@@ -36,7 +36,7 @@ def tell(app):
 
 
 class Handler(SimpleHTTPRequestHandler):
-    server_version = "KanjiGame"
+    server_version = "WebGames"
     extensions_map = {"": "application/octet-stream", ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8",
                       ".json": "application/json", ".webmanifest": "application/manifest+json", ".txt": "text/plain; charset=utf-8", ".png": "image/png", ".woff2": "font/woff2"}
 
