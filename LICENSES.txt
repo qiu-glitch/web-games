@@ -8,6 +8,40 @@ Changes: selected parts were simplified, moved to a common origin, scaled, packe
 Simplified copies of the 4.0 meshes were taken from https://github.com/ashemag/human-atlas (code MIT License, data CC BY 4.0).
 
 
+Pictures and clips in cath/img/
+===============================
+Each file was cropped, scaled down and, for clips, turned into a strip of still frames. Each stays under the licence of its source.
+x_cag, x_bef, x_wire, x_bal, x_st, x_aft.jpg: Suyash Dwivedi, CC BY-SA 4.0
+    https://commons.wikimedia.org/wiki/File:CAG%2BPTCA_67Yrs_Male_10FPS_%289%29.webm
+x_ivus.jpg: J. Arnold et al., Cardiovascular Ultrasound 2008, CC BY 2.0
+    https://commons.wikimedia.org/wiki/File:The-role-of-Intravascular-Ultrasound-in-the-management-of-spontaneous-coronary-artery-dissection-1476-7120-6-24-S4.ogv
+x_ice.jpg: T. Shalganov et al., Cardiovascular Ultrasound 2005, CC BY 2.0
+    https://commons.wikimedia.org/wiki/File:Preventing-complicated-transseptal-puncture-with-intracardiac-echocardiography-case-report-1476-7120-3-5-S1.ogv
+x_as.jpg: CardioNetworks ECHOpedia, CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File:Stenosis_of_aortic_valve_E00862_%28CardioNetworks_ECHOpedia%29.webm
+x_afecg.jpg: CardioNetworks ECGpedia, CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File:Afib_ecg_%28CardioNetworks_ECGpedia%29.jpg
+x_sheath.jpg: Maryam seyfikar, CC BY-SA 4.0
+    https://commons.wikimedia.org/wiki/File:Introducer_sheaths.jpg
+x_band.jpg: Vysotsky, CC BY-SA 4.0
+    https://commons.wikimedia.org/wiki/File:RACDband2025.jpg
+x_stent.jpg: U.S. Food and Drug Administration, public domain
+    https://commons.wikimedia.org/wiki/File:Taxus_stent_FDA.jpg
+x_lab.jpg: Neoflash, CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File:Herzkatheterlabor_modern.jpeg
+x_oct.jpg: A. R. Papapanagiotou et al., Journal of Cardiovascular Development and Disease, CC BY 4.0
+    https://doi.org/10.3390/jcdd12120497
+x_sfa0, x_sfa1.jpg: S. S. N. Zafar Ahmed, B. Ali, Cureus, CC BY 4.0
+    https://doi.org/10.7759/cureus.109305
+x_tavi.jpg: M. E. Diaz Nuila et al., European Heart Journal: Case Reports, CC BY 4.0
+    https://doi.org/10.1093/ehjcr/ytae040
+x_map, x_pfa.jpg: K. Z. Thant et al., European Heart Journal. Case Reports, CC BY 4.0
+    https://doi.org/10.1093/ehjcr/ytag751
+x_cto0, x_cto1.jpg: D. Wang et al., Clinical Case Reports, CC BY 4.0
+    https://doi.org/10.1002/ccr3.9504
+Licences: https://creativecommons.org/licenses/by-sa/4.0/  by-sa/3.0/  by/4.0/  by/2.0/
+
+
 Fonts (subsets are embedded in the HTML files)
 ==============================================
 Shippori Mincho B1   Copyright 2021 The Shippori Mincho Project Authors (https://github.com/fontdasu/ShipporiMincho)

@@ -1,7 +1,7 @@
 {
  "name": "カテ室のトリセツ",
  "short_name": "カテ室",
- "description": "心臓カテーテル治療の流れを、手を動かして覚えるゲーム。PCI、CTO、TAVI、アブレーション、EVT",
+ "description": "心臓カテーテル治療の流れを、見てまなんで、手を動かして覚えるゲーム。PCI、EVT、TAVI、アブレーション、CTO",
  "lang": "ja",
  "start_url": "./",
  "scope": "./",
