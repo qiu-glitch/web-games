@@ -38,7 +38,7 @@ def tell(app):
 class Handler(SimpleHTTPRequestHandler):
     server_version = "KanjiGame"
     extensions_map = {"": "application/octet-stream", ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8",
-                      ".json": "application/json", ".txt": "text/plain; charset=utf-8", ".png": "image/png", ".woff2": "font/woff2"}
+                      ".json": "application/json", ".webmanifest": "application/manifest+json", ".txt": "text/plain; charset=utf-8", ".png": "image/png", ".woff2": "font/woff2"}
 
     def log_message(self, *a):
         pass
@@ -71,7 +71,7 @@ class Handler(SimpleHTTPRequestHandler):
             return self.reply({"kanji": 1, "url": "http://" + host})
         if path == "/api/live":
             return self.live(app, me) if ok else self.send_error(400)
-        if not re.fullmatch(r"/([\w\-]+/)?([\w\-]+(\.(html|js|json|png|woff2|txt))?)?", path):
+        if not re.fullmatch(r"/([\w\-]+/)?([\w\-]+(\.(html|js|json|webmanifest|png|woff2|txt))?)?", path):
             return self.send_error(404)
         super().do_GET()
 
