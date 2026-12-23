@@ -29,7 +29,7 @@ iPhone は Safari の共有ボタンから「ホーム画面に追加」、Andro
 
 - 漢字の読みの確認: [JMdict / KANJIDIC2](https://www.edrdg.org/)（© EDRDG、CC BY-SA 4.0）
 - 筆順: [KanjiVG](https://kanjivg.tagaini.net/)（© Ulrich Apel、CC BY-SA 3.0）
-- 書体: しっぽり明朝 B1、佑字 朴、ポッタ One、Noto Serif CJK、Barlow Condensed（SIL Open Font License 1.1）
+- 書体: LINE Seed JP、佑字 朴、ポッタ One、しっぽり明朝 B1、Noto Sans / Serif CJK（SIL Open Font License 1.1）
 - 通信: [PeerJS](https://peerjs.com/)、QRコード: qrcode-generator（MIT License）
 
 ライセンスの全文は [LICENSES.txt](LICENSES.txt)。漢検の級の表示は目安で、日本漢字能力検定協会とは関係がない。

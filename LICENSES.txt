@@ -4,7 +4,8 @@ Shippori Mincho B1   Copyright 2021 The Shippori Mincho Project Authors (https:/
 Yuji Boku            Copyright 2021 The Yuji Project Authors (https://github.com/Kinutafontfactory/Yuji)
 Potta One            Copyright 2020 The Potta Project Authors (https://github.com/go108go/Potta), all rights reserved.
 Noto Serif CJK       (c) 2017-2023 Adobe (http://www.adobe.com/)
-Barlow Condensed     Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+LINE Seed JP         (c) LY Corporation (https://seed.line.me/)
+Noto Sans CJK        (c) 2014-2021 Adobe (http://www.adobe.com/)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
