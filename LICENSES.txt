@@ -1,3 +1,13 @@
+3D anatomy in cath/ (embedded in the HTML file)
+===============================================
+BodyParts3D 4.0, (c) The Database Center for Life Science, licensed under CC Attribution 4.0 International.
+Data:    https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html
+License: https://creativecommons.org/licenses/by/4.0/ (database license page: https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html)
+Changes: selected parts were simplified, moved to a common origin, scaled, packed as 16-bit integers;
+         vessels were rebuilt as tubes along their centre lines; left atrium and pulmonary veins were merged.
+Simplified copies of the 4.0 meshes were taken from https://github.com/ashemag/human-atlas (code MIT License, data CC BY 4.0).
+
+
 Fonts (subsets are embedded in the HTML files)
 ==============================================
 Shippori Mincho B1   Copyright 2021 The Shippori Mincho Project Authors (https://github.com/fontdasu/ShipporiMincho)
