@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="ブラウザーで遊べるゲーム集。漢字深海、百鬼漢字夜行">
 <meta property="og:title" content="Web Games"><meta property="og:image" content="https://qiu-glitch.github.io/web-games/icon-512.png">
-<meta name="theme-color" content="#0a2f57"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#0a2f57"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Web Games"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
 <style>
-*{box-sizing:border-box;margin:0}html{height:100%;background:#071a40}body{min-height:100%;display:flex;flex-direction:column;font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;color:#fff}
+*{box-sizing:border-box;margin:0}html{height:100%;background:#071a40}body{min-height:var(--H,100%);display:flex;flex-direction:column;font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;color:#fff}
 .top{position:absolute;z-index:2;left:max(20px,env(safe-area-inset-left));top:calc(14px + env(safe-area-inset-top));font:800 17px/1 "Avenir Next","Hiragino Sans",system-ui,sans-serif;letter-spacing:.02em;text-shadow:0 1px 8px #0009}
 main{flex:1;display:flex;flex-direction:column}a{flex:1 0 min(46vh,300px);position:relative;display:grid;grid-template-columns:min(38vw,24vh,230px) minmax(0,auto);gap:min(6vw,34px);align-items:center;justify-content:center;padding:48px min(7vw,60px) 30px;color:inherit;text-decoration:none;background:var(--s)}
-a+a{clip-path:polygon(0 26px,100% 0,100% 100%,0 100%);margin-top:-26px;padding-top:52px}a:last-child{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
+a:first-child{padding-top:calc(48px + env(safe-area-inset-top))}a+a{clip-path:polygon(0 26px,100% 0,100% 100%,0 100%);margin-top:-26px;padding-top:52px}a:last-child{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
 img{width:100%;border-radius:22%;display:block;box-shadow:0 14px 34px #0007;transition:transform .2s}a:active img,a:hover img{transform:scale(1.04) rotate(-1.5deg)}a:focus-visible{outline:4px solid #fff;outline-offset:-10px}
 h2{font-size:min(8.4vw,46px);line-height:1.25;letter-spacing:.04em;text-shadow:0 2px 14px #0008}p{font:600 min(4vw,18px)/1.6 "Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic UI","Noto Sans JP",sans-serif;margin-top:8px;text-shadow:0 1px 8px #000a}
-@media(min-aspect-ratio:1/1){main{flex-direction:row;flex-wrap:wrap}a{flex:1 0 320px;grid-template-columns:1fr;justify-items:center;text-align:center;align-content:center;gap:26px}img{width:min(26vw,42vh,300px)}a+a{margin:0 0 0 -40px;padding-top:48px;padding-left:80px;clip-path:polygon(40px 0,100% 0,100% 100%,0 100%)}h2{font-size:min(4vw,50px)}p{font-size:min(1.7vw,18px)}}
+@media(min-aspect-ratio:1/1){main{flex-direction:row;flex-wrap:wrap}a{flex:1 0 320px;grid-template-columns:1fr;justify-items:center;text-align:center;align-content:center;gap:26px}img{width:min(26vw,42vh,300px)}a:first-child{padding-top:48px}a+a{margin:0 0 0 -40px;padding-top:48px;padding-left:80px;clip-path:polygon(40px 0,100% 0,100% 100%,0 100%)}h2{font-size:min(4vw,50px)}p{font-size:min(1.7vw,18px)}}
 </style>
 </head>
 <body>
@@ -22,5 +22,18 @@ h2{font-size:min(8.4vw,46px);line-height:1.25;letter-spacing:.04em;text-shadow:0
 <a href="deep/" style="--s:radial-gradient(120% 90% at 30% 0,#7fe4f0,#1f93c4 42%,#0a3a78 100%)"><img src="deep/icon-512.png" alt=""><div><h2>漢字深海</h2><p>海面から水深10,920mまで、漢字に答えながら潜る</p></div></a>
 <a href="yokai/" style="--s:linear-gradient(180deg,#1b2458,#5b2a5e 26%,#d23c2a 62%,#f0842f)"><img src="yokai/icon-512.png" alt=""><div><h2>百鬼<br>漢字夜行</h2><p>夜道の妖怪を、漢字の御札で封じる</p></div></a>
 </main>
+<script>'use strict';
+const Fit=(()=>{
+  const F={h:innerHeight,top:0,app:false,on:[]},R=document.documentElement,mk=c=>{const p=document.createElement('i');p.style.cssText='position:fixed;left:0;top:0;width:0;visibility:hidden;pointer-events:none;'+c;return p};
+  const ios=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.maxTouchPoints>1&&/Mac/.test(navigator.platform)),a=mk('height:env(safe-area-inset-top,0px)');
+  const full=()=>navigator.standalone===true||matchMedia('(display-mode:standalone)').matches||matchMedia('(display-mode:fullscreen)').matches;
+  F.measure=()=>{if(!a.isConnected)(document.body||R).append(a);F.app=full();let h=innerHeight;const t=Math.round(a.getBoundingClientRect().height),tall=innerHeight>=innerWidth,s=tall?Math.max(screen.width,screen.height):Math.min(screen.width,screen.height),gap=s-h;
+    if(ios&&F.app&&t>0&&gap>0&&gap<=t+6)h=s;
+    const same=h===F.h&&t===F.top;F.h=h;F.top=t;R.style.setProperty('--H',h+'px');if(!same)for(const f of F.on)f()};
+  F.measure();addEventListener('resize',F.measure);addEventListener('orientationchange',()=>setTimeout(F.measure,250));addEventListener('pageshow',F.measure);for(const t of[60,300,900,2000])setTimeout(F.measure,t);
+
+  document.addEventListener('focusout',()=>setTimeout(()=>{if(!/INPUT|TEXTAREA/.test((document.activeElement||{}).tagName||''))scrollTo(0,0)},80));
+  return F})();
+</script>
 </body>
 </html>
